@@ -1,0 +1,2 @@
+"""Stock Agent Lab backend."""
+
